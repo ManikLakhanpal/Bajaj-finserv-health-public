@@ -1,0 +1,35 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "REST API for BFHL Chitkara University Qualifier 2026",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "dev": "nodemon --env-file=.env index.js",
+    "test": "node --env-file=.env index.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "bfhl",
+    "chitkara"
+  ],
+  "author": "Manik Lakhanpal",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/google-genai": "^0.0.7",
+    "@langchain/openai": "^1.2.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "langchain": "^0.1.37",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
